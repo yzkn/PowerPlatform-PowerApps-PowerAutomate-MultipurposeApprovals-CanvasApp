@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{244351d2-0dd5-4907-935e-018a49b2d446}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{aa90c665-bd74-506d-a936-7b1a2d60e548}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{a68aa3de-9586-5334-b233-42687b82922e}" name="General"><labels><label description="申請種別" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{dc604333-83d7-51b0-8cac-84c33da8fe46}"><labels><label description="名称" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

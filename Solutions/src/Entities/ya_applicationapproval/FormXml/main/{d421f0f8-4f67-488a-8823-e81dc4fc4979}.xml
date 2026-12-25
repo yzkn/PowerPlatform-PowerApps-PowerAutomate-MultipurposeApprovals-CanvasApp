@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{d421f0f8-4f67-488a-8823-e81dc4fc4979}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{f862090e-e270-5e89-9d40-8c132e23fafc}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{b2bd26f9-c5e3-5449-8555-bc555077cee7}" name="General"><labels><label description="承認" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{c25939fc-09f3-5f8e-89ce-fbb7713f1699}"><labels><label description="ID" languagecode="1041" /></labels><control id="ya_id" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_id" disabled="true" /></cell></row>
+<row><cell id="{867d7c18-76b8-5765-8a77-1a61b6ac6211}"><labels><label description="申請書" languagecode="1041" /></labels><control id="ya_applicationrequest" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_applicationrequest" /></cell></row>
+<row><cell id="{e5c0df7a-76ed-5c3d-bc98-f2b89257d623}"><labels><label description="承認順" languagecode="1041" /></labels><control id="ya_order" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_order" /></cell></row>
+<row><cell id="{d81fea1f-eb9c-5748-91d4-f953575adf91}"><labels><label description="承認者" languagecode="1041" /></labels><control id="ya_approver" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_approver" /></cell></row>
+<row><cell id="{2aa7546a-674b-58dc-b0a8-72433a671fd6}"><labels><label description="承認ステータス" languagecode="1041" /></labels><control id="ya_approvalstatus" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_approvalstatus" /></cell></row>
+<row><cell id="{0763e9a0-f6de-52b9-af75-497b9d4a738f}"><labels><label description="処理日" languagecode="1041" /></labels><control id="ya_operatedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_operatedon" disabled="true" /></cell></row>
+<row><cell id="{1bf278bb-de1f-5b01-b585-a2aaf95e2571}"><labels><label description="コメント" languagecode="1041" /></labels><control id="ya_comment" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_comment" disabled="true" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
