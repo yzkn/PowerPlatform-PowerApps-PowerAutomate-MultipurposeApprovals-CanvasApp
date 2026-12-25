@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{b51e38ad-2637-4977-9089-b3461b397b79}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{c908f88a-7597-540a-a747-6f8ec5d8ac93}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{a34cac78-2dc5-5880-9a29-bacdfa7bd84f}" name="General"><labels><label description="申請書" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{07bf5d96-ed93-5424-a3bc-8c139df00d98}"><labels><label description="ID" languagecode="1041" /></labels><control id="ya_id" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_id" disabled="true" /></cell></row>
+<row><cell id="{7caede64-5b6e-50c5-bbcc-976ebc0b7f41}"><labels><label description="申請種別" languagecode="1041" /></labels><control id="ya_applicationtype" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_applicationtype" /></cell></row>
+<row><cell id="{edc261c6-fd92-5944-8483-8103293c862a}"><labels><label description="申請の状況" languagecode="1041" /></labels><control id="ya_requeststatus" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_requeststatus" disabled="true" /></cell></row>
+<row><cell id="{7e660a1d-b961-5e3a-96d3-556b3a1a5b2a}"><labels><label description="状況の説明" languagecode="1041" /></labels><control id="ya_statusnote" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_statusnote" disabled="true" /></cell></row>
+<row><cell id="{47fce5c5-d909-5a54-a6e8-04debcd06eb3}"><labels><label description="申請者" languagecode="1041" /></labels><control id="createdby" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="createdby" disabled="true" /></cell></row>
+<row><cell id="{2d2b2fa1-25e7-5f47-976b-d79342eca96f}"><labels><label description="申請日" languagecode="1041" /></labels><control id="createdon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="createdon" disabled="true" /></cell></row>
+<row><cell id="{2ad1627f-71c8-58c7-ad25-eda98ac8e21d}"><labels><label description="申請開始" languagecode="1041" /></labels><control id="ya_applicationrequested" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="ya_applicationrequested" /></cell></row>
+</rows></section>                <section name="items" id="{5e8f59c9-73bd-59c4-aad1-cd622f27cba0}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="申請書項目" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{e3d3355e-43da-57cc-8d75-df84fd4c5ce1}" locklevel="0" colspan="1" rowspan="6" showlabel="false">
+                        <labels><label description="申請書項目" languagecode="1041" /></labels>
+                        <control id="items" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <ViewId>{50895957-0e38-491a-8148-4328f9c2efd3}</ViewId>
+                            <IsUserView>false</IsUserView>
+                            <RelationshipName>ya_ApplicationRequestItem_ya_ApplicationR</RelationshipName>
+                            <TargetEntityType>ya_applicationrequestitem</TargetEntityType>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RecordsPerPage>10</RecordsPerPage>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+                <section name="approvals" id="{cdfd0d41-ca20-5305-ad9d-b2a9e50d3bef}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="承認" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{b74d88f5-f483-5723-a2a9-3b2c5145d643}" locklevel="0" colspan="1" rowspan="6" showlabel="false">
+                        <labels><label description="承認" languagecode="1041" /></labels>
+                        <control id="approvals" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <ViewId>{81653840-731f-4a49-a434-3bc0de629cbc}</ViewId>
+                            <IsUserView>false</IsUserView>
+                            <RelationshipName>ya_ApplicationApproval_ya_ApplicationRequ</RelationshipName>
+                            <TargetEntityType>ya_applicationapproval</TargetEntityType>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RecordsPerPage>10</RecordsPerPage>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+</sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

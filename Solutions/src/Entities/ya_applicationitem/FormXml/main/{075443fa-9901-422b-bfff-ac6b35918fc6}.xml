@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{075443fa-9901-422b-bfff-ac6b35918fc6}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{c47f598a-b71a-54ae-81f3-9b23c7489b81}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{ccbe7bf1-99b5-5f87-96c4-2cf0338490dc}" name="General"><labels><label description="申請項目" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{fb6af9cb-507c-521a-9f3d-9536f774f125}"><labels><label description="申請種別" languagecode="1041" /></labels><control id="ya_applicationtype" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_applicationtype" /></cell></row>
+<row><cell id="{3ff10d02-cd58-5ad0-8f93-330014743cd9}"><labels><label description="表示順" languagecode="1041" /></labels><control id="ya_order" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_order" /></cell></row>
+<row><cell id="{09b80355-84fc-5c5a-9726-b456d63d82dc}"><labels><label description="項目名" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+<row><cell id="{a083f5ae-4f86-526c-beed-ab8858486c36}"><labels><label description="説明" languagecode="1041" /></labels><control id="ya_description" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_description" /></cell></row>
+<row><cell id="{bb71e882-2eb9-5ff5-a5f6-320921cc8d30}"><labels><label description="項目種別" languagecode="1041" /></labels><control id="ya_itemtype" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_itemtype" /></cell></row>
+<row><cell id="{87c81c29-65d1-5f63-a719-5b59338a02c6}"><labels><label description="必須" languagecode="1041" /></labels><control id="ya_required" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="ya_required" /></cell></row>
+<row><cell id="{8a6820f8-d002-57c6-978c-d5fa4655ee42}"><labels><label description="選択肢（「、」で区切る）" languagecode="1041" /></labels><control id="ya_choices" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_choices" /></cell></row>
+<row><cell id="{9317d6de-1725-520a-aa24-41b861eb5524}"><labels><label description="既定値" languagecode="1041" /></labels><control id="ya_defaultvalue" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_defaultvalue" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

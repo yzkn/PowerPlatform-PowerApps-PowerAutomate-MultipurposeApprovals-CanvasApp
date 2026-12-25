@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>ya__1b195</Name>
+  <AppVersion>2026-12-25T06:55:32Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.26121.9.0</CreatedByClientVersion>
+  <MinClientVersion>3.26121.9.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"1366","primaryDeviceHeight":"768","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Tablet","publisherVersion":"3.26121.9","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false","sienaVersion":"20261225T064332Z-3.22122.15.0","showStatusBar":"false","m365CopilotSettingValue":"0"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>rgba(135, 100, 184, 1)</BackgroundColor>
+  <DisplayName>申請</DisplayName>
+  <Description>申請の内容を選んで入力し、承認者を決めて申請する</Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified"}},"dataSources":{"申請種別マスタ":{"entitySetName":"ya_applicationtypes","logicalName":"ya_applicationtype"},"申請項目マスタ":{"entitySetName":"ya_applicationitems","logicalName":"ya_applicationitem"},"申請項目種別マスタ":{"entitySetName":"ya_itemtypes","logicalName":"ya_itemtype"},"ユーザー ":{"entitySetName":"systemusers","logicalName":"systemuser"},"申請書":{"entitySetName":"ya_applicationrequests","logicalName":"ya_applicationrequest"},"申請書項目":{"entitySetName":"ya_applicationrequestitems","logicalName":"ya_applicationrequestitem"},"承認":{"entitySetName":"ya_applicationapprovals","logicalName":"ya_applicationapproval"}}}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"ya_applicationtype","componenttype":1},{"logicalname":"ya_applicationitem","componenttype":1},{"logicalname":"ya_itemtype","componenttype":1},{"logicalname":"systemuser","componenttype":1},{"logicalname":"ya_applicationrequest","componenttype":1},{"logicalname":"ya_applicationrequestitem","componenttype":1},{"logicalname":"ya_applicationapproval","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/ya__1b195_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/ya__1b195_DocumentUri.msapp</DocumentUri>
+  <AdditionalUris />
+</CanvasApp>

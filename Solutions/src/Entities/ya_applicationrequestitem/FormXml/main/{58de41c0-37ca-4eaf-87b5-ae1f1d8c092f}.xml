@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{58de41c0-37ca-4eaf-87b5-ae1f1d8c092f}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{5cf63ac3-5b07-5ed2-ae20-5777b8910258}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{7e6c3081-7df2-53bb-92d2-8f8f086cf000}" name="General"><labels><label description="申請書項目" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{bbe494c0-10a7-5d36-b7c2-d7c2b994fb64}"><labels><label description="ID" languagecode="1041" /></labels><control id="ya_id" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_id" disabled="true" /></cell></row>
+<row><cell id="{86abfe04-3ebf-5e08-b07b-f833300d6be8}"><labels><label description="申請書" languagecode="1041" /></labels><control id="ya_applicationrequest" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_applicationrequest" /></cell></row>
+<row><cell id="{7dfe5350-3bba-5b56-be86-f48bf1db6628}"><labels><label description="表示順" languagecode="1041" /></labels><control id="ya_order" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_order" /></cell></row>
+<row><cell id="{7bb91285-3fd8-5495-9433-00dcf5c93c49}"><labels><label description="申請書項目名" languagecode="1041" /></labels><control id="ya_itemname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_itemname" /></cell></row>
+<row><cell id="{baa007c9-1ae3-5ccf-92fc-f3cc6cbb1b88}"><labels><label description="申請書項目値" languagecode="1041" /></labels><control id="ya_itemvalue" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_itemvalue" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
